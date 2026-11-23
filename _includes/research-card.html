@@ -1,0 +1,32 @@
+{% assign item = include.item %}
+<article class="paper-card{% unless item.image %} paper-card--text{% endunless %}" id="{{ item.id }}">
+{% if item.image %}
+<div class="paper-figures">
+<a class="paper-figure" href="{{ item.image | prepend: '/images/research/' | relative_url }}" target="_blank" rel="noopener" title="Open the picture">
+<img src="{{ item.image | prepend: '/images/research/' | relative_url }}" alt="{{ item.alt | escape }}"{% if item.width %} width="{{ item.width }}" height="{{ item.height }}"{% endif %} loading="lazy">
+</a>
+{% if item.plates %}
+<div class="paper-plates">
+{% for plate in item.plates %}
+<figure class="paper-plate">
+<a href="{{ plate.image | prepend: '/images/research/' | relative_url }}" target="_blank" rel="noopener" title="Open the picture"><img src="{{ plate.image | prepend: '/images/research/' | relative_url }}" alt="{{ plate.alt | escape }}"{% if plate.width %} width="{{ plate.width }}" height="{{ plate.height }}"{% endif %} loading="lazy"></a>
+{% if plate.label %}<figcaption>{{ plate.label }}</figcaption>{% endif %}
+</figure>
+{% endfor %}
+</div>
+{% if item.plates_caption %}<p class="paper-plates-caption">{{ item.plates_caption }}</p>{% endif %}
+{% endif %}
+</div>
+{% endif %}
+<div class="paper-body">
+<p class="paper-venue">{{ item.venue }}{% if item.badge %}<span class="pub-badge">{{ item.badge }}</span>{% endif %}</p>
+<h2 class="paper-title">{{ item.title }}</h2>
+<p class="paper-authors">{{ item.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if item.note %} <span class="paper-note">({{ item.note }})</span>{% endif %}</p>
+{% for para in item.text %}<p class="paper-text">{{ para }}</p>{% endfor %}
+{% if item.links and item.links.size > 0 %}
+<div class="paper-links">
+{% for link in item.links %}<a href="{{ link.url }}" target="_blank" rel="noopener" class="btn-pill {% if link.primary %}btn-doi{% else %}btn-link{% endif %}">{{ link.label }}</a>{% endfor %}
+</div>
+{% endif %}
+</div>
+</article>

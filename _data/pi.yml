@@ -1,0 +1,10 @@
+# Education, shown on the About page (education) and in the home page card (educationshort).
+- education:
+    - "(2022 - present) Ph.D. candidate, Industrial Engineering and Management Sciences, Northwestern University"
+    - "(2021 - 2022) M.S.E., Biomedical Engineering, Johns Hopkins University"
+    - "(2020 - 2022) M.S., Electronic Engineering, Tsinghua University"
+    - "(2016 - 2020) B.Eng., Electronic Engineering, Tsinghua University"
+  educationshort:
+    - "Industrial Engineering and Management Sciences"
+    - "Kellogg Center for Science of Science and Innovation"
+    - "Advisor: Dashun Wang"

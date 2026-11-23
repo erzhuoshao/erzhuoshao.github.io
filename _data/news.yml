@@ -1,0 +1,20 @@
+# News items shown in the sidebar of the home page.
+# The 3 most recent are shown; all appear on /allnews.
+# Each entry needs: date, headline
+- date: November 2026
+  headline: "Invited talk on Bolero at the School of Journalism and Mass Communication, University of Wisconsin–Madison"
+
+- date: August 2026
+  headline: "Our study of large language models and US federal research funding is published in <em>PNAS</em>"
+
+- date: August – September 2026
+  headline: "Visiting scholar at the University of Copenhagen"
+
+- date: July 2026
+  headline: "Invited talk at the Center for Advanced Study in the Behavioral Sciences (CASBS), Stanford University, and a contributed talk on shared leadership at IC2S2"
+
+- date: June 2026
+  headline: "Presented SciSciGPT at ICSSI 2026 and NetSci 2026, and Shared Leadership in Science at NetSci 2026"
+
+- date: March 2026
+  headline: "SciSciGPT is on the cover of <em>Nature Computational Science</em>"

@@ -1,6 +1,13 @@
 ---
-layout: archive
+title: "CV"
+layout: page
 permalink: /cv/
-author_profile: true
+sitemap: false
+search: false
 ---
-Download [pdf](https://drive.google.com/file/d/1pQegIFNcLMJEqwatT_RPdf6IFgNxQ4SO/view?usp=sharing) here.
+
+<meta http-equiv="refresh" content="0; url={{ site.links.cv | prepend: '/' | relative_url }}">
+
+# Curriculum vitae
+
+<p><a href="{{ site.links.cv | prepend: '/' | relative_url }}">Open the CV (PDF)</a></p>

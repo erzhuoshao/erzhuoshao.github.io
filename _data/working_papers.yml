@@ -1,0 +1,10 @@
+# Working papers, shown on the Publications page in the order listed.
+# `card` is the id of the paper's card in _data/research.yml.
+- title: "Bolero: An Open Framework for the Co-Evolution of Findings and Research Programs"
+  authors: "<b>Shao, E.</b>, Qian, Y., Eren, E., Lin, Z., Bai, Y., &amp; Wang, D."
+  card: bolero
+
+- title: "Shared Leadership in Science"
+  authors: "<b>Shao, E.</b>, Tripodi, G., Qian, Y., &amp; Wang, D."
+  equal: "Erzhuo Shao and Giorgio Tripodi contributed equally."
+  card: shared-leadership

@@ -1,0 +1,116 @@
+# One card per paper, shown on the Research page in the order listed.
+# To add a paper: copy a block and give it a new id.
+#
+#   id       anchor of the card, e.g. /research/#sciscigpt
+#   image    main picture, a file in images/research/ (leave out if there is none)
+#   width, height   pixel size of the picture file (so the page keeps its layout while pictures load)
+#   alt      one sentence describing the picture
+#   plates   optional second row of pictures under the main one (image, label, alt),
+#            with one caption for the row (plates_caption)
+#   venue    journal and year, or "Working paper"
+#   badge    optional short label, e.g. a cover
+#   title    the title of the paper
+#   authors  author list; write **Erzhuo Shao** to bold the name
+#   note     optional note after the authors
+#   text     one or more paragraphs
+#   links    buttons under the text (label, url, and optionally primary: true)
+
+- id: sciscigpt
+  image: sciscigpt-cover.webp
+  width: 900
+  height: 1203
+  alt: "Cover of Nature Computational Science, March 2026: Human–AI collaboration in the science of science."
+  venue: Nature Computational Science, 2026
+  badge: Cover, March 2026 issue
+  title: "SciSciGPT: Advancing Human–AI Collaboration in the Science of Science"
+  authors: "**Erzhuo Shao**, Yifang Wang, Yifan Qian, Zhenyu Pan, Han Liu, Dashun Wang"
+  text:
+    - SciSciGPT is an open-source, prototype AI collaborator that uses the science of science as a testbed to explore the potential of research tools powered by large language models. It automates complex workflows, supports diverse analytical approaches, accelerates research prototyping and iteration, and facilitates reproducibility.
+    - Through case studies, we demonstrate its ability to streamline a wide range of empirical and analytical research tasks, and we propose a capability maturity model for LLM agents in human–AI collaboration. SciSciGPT has a public chat interface and more than 1,000 registered users to date.
+  links:
+    - label: Paper
+      url: https://www.nature.com/articles/s43588-025-00906-6
+      primary: true
+    - label: Chat interface
+      url: https://sciscigpt.com
+    - label: Code
+      url: https://github.com/Northwestern-CSSI/SciSciGPT
+    - label: Research briefing
+      url: https://www.nature.com/articles/s43588-025-00935-1
+    - label: Kellogg Insight
+      url: https://insight.kellogg.northwestern.edu/article/can-a-new-gpt-accelerate-human-ai-collaboration-in-science
+
+- id: bolero
+  image: bolero-fig1.webp
+  width: 1600
+  height: 825
+  alt: "Figure 1 of the Bolero manuscript: the research loop and the dreaming loop around the epistemic world model, and how the world model grows over time."
+  plates:
+    - image: bolero-vortex-time100.webp
+      width: 600
+      height: 600
+      label: time 100
+      alt: "A Taylor–Green vortex at time 100: a regular array of vortices that rotate in alternating directions."
+    - image: bolero-vortex-time1200.webp
+      width: 600
+      height: 600
+      label: time 1200
+      alt: "The same run at time 1200: the array has broken up into stretched, irregular vortices."
+  plates_caption: "From the physics case study: a Taylor–Green vortex in a compressible fluid with odd viscosity, at two times of the same run. Brown is counterclockwise rotation, blue is clockwise."
+  venue: Working paper
+  title: "Bolero: An Open Framework for the Co-Evolution of Findings and Research Programs"
+  authors: "**Erzhuo Shao**, Yifan Qian, Ege Eren, Zihang Lin, Yue Bai, Dashun Wang"
+  text:
+    - Open-ended research advances through the co-evolution of findings and research programs. Programs pose questions, findings answer them, and the answers reshape the programs that set the next questions. Current AI scientists rarely implement this co-evolution.
+    - Bolero is an open framework in which findings and research programs co-evolve autonomously, so that what is known directs what is explored next. A research loop produces findings, and a dreaming loop integrates them into research programs whose open directions guide the next questions. We examine Bolero in case studies in the science of science and in physics.
+  links: []
+
+- id: shared-leadership
+  image: shared-leadership-fig1.webp
+  width: 1600
+  height: 765
+  alt: "Figure 1 of the manuscript: disciplinary norms, organizational boundaries and career stages shape shared leadership, which relates to scientific impact, disruption, novelty, science spillover and broader impact."
+  venue: Working paper
+  title: Shared Leadership in Science
+  authors: "**Erzhuo Shao**†, Giorgio Tripodi†, Yifan Qian, Dashun Wang"
+  note: "† equal contribution"
+  text:
+    - Science policy increasingly promotes team-based research and faculty collaboration through multi-PI grants, centers, and cross-disciplinary initiatives. Yet the evidence guiding these efforts is based almost entirely on authorship teams, which capture contributions but not leadership.
+    - By distinguishing faculty from non-faculty members on publications, we provide a large-scale analysis of shared leadership in science, and of how papers co-led by several faculty members differ in citations, novelty, disruption, spillover across disciplines, and attention beyond academia.
+  links: []
+
+- id: figures-as-interfaces
+  image: figures-as-interfaces-framework.webp
+  width: 1600
+  height: 1303
+  alt: "The conceptual framework of the paper: user inputs, LLM-native figures, data-driven artifacts, the LLM engine and the databases."
+  venue: arXiv, 2026
+  title: "Figures as Interfaces: Toward LLM-Native Artifacts for Scientific Discovery"
+  authors: "Yifang Wang, Rui Sheng, **Erzhuo Shao**, Yifan Qian, Haotian Li, Nan Cao, Dashun Wang"
+  text:
+    - In most human–AI collaborations, figures are still treated as static visual summaries. Once rendered, they are images to be re-interpreted from pixels or captions.
+    - We introduce LLM-native figures, data-driven artifacts that are both human-legible and machine-addressable. Each one embeds its provenance, namely the data subset, the analytical operations and code, and the visualization specification that generated it. This redefines the figure not as an end product but as an interface for discovery.
+  links:
+    - label: Preprint
+      url: https://arxiv.org/abs/2604.08491
+      primary: true
+    - label: Demo
+      url: https://llm-native-figure.com/
+
+- id: llm-research-funding
+  image: llm-funding-fig1.webp
+  width: 1600
+  height: 799
+  alt: "Figure 1 of the paper: the estimated use of language models in NSF and NIH grants from 2021 to 2025, at the corpus level and at the level of individual grants."
+  venue: PNAS, 2026
+  title: The Rise of Large Language Models and the Direction and Impact of US Federal Research Funding
+  authors: "Yifan Qian, Zhe Wen, Alexander C. Furnas, Yue Bai, **Erzhuo Shao**, Dashun Wang"
+  text:
+    - Federal research funding shapes the direction, diversity, and impact of the US scientific enterprise. We examine the involvement of large language models (LLMs) in the federal funding pipeline, using confidential NSF and NIH proposal submissions from two large US R1 universities and the full population of publicly released NSF and NIH awards.
+    - LLM use rises sharply beginning in 2023 and is associated with lower semantic distinctiveness, positioning projects closer to recently funded work within the same agency. At NIH, LLM use is positively associated with proposal success and higher early-stage publication output, whereas no comparable associations are observed at NSF.
+  links:
+    - label: Paper
+      url: https://www.pnas.org/doi/10.1073/pnas.2601439123
+      primary: true
+    - label: Nature news
+      url: https://www.nature.com/articles/d41586-026-00369-3

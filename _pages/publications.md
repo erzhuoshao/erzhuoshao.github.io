@@ -1,75 +1,31 @@
 ---
-layout: archive
+title: "Publications"
+layout: page
 permalink: /publications/
-title: Publications
-author_profile: true
 ---
 
-### One-shot Transfer Learning for Population Mapping
+# Publications
 
-**Erzhuo Shao\***, J. Feng\*, Y. Wang, T. Xia, Y. Li.
+<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
 
-*The Conference on Information and Knowledge Management (CIKM 2021)*
+<div class="section-card" id="pubList">
+<h2>Science of science and AI</h2>
 
-[[paper]](https://arxiv.org/abs/2108.06228) [[code]](https://github.com/erzhuoshao/PSRNet-CIKM) [[talk]](https://www.youtube.com/watch?v=G7NxgD7xb4M)
+{% bibliography --query @*[group=scisci] %}
 
+<h2>Working papers</h2>
 
+<ol class="bibliography">
+{% for wp in site.data.working_papers %}
+<li><div class="pub-entry" data-pub-searchable>
+  <div class="text-justify">{{ wp.authors }} {{ wp.title }}. <i>Working paper</i>.</div>
+  {% if wp.equal %}<div class="pub-notes"><span class="pub-equal">{{ wp.equal }}</span></div>{% endif %}
+  {% if wp.card %}<div class="pub-actions"><a href="{{ '/research/#' | append: wp.card | relative_url }}" class="btn-pill btn-link">About this paper</a></div>{% endif %}
+</div></li>
+{% endfor %}
+</ol>
 
-### Degree Planning with PLAN-BERT: Multi-Semester Recommendation Using Future Courses of Interest
+<h2>Earlier work in machine learning</h2>
 
-**Erzhuo Shao**, S. Guo, Z. Pardos.
-
-*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2021)*
-
-[[paper]](https://ojs.aaai.org/index.php/AAAI/article/view/17751) [[code]](https://github.com/CAHLR/plan-bert-aaai) [[package]](https://pypi.org/project/PLANBERT/)
-
-
-
-### DeepFlowGen: Intention-aware Fine Grained Crowd Flow Generation via Deep Neural Networks
-
-**Erzhuo Shao**, H. Wang, J. Feng, T. Xia, H. Yang, L. Geng, D. Jin, Y. Li.
-
-*IEEE Transactions on Knowledge and Data Engineering (TKDE)*
-
-[[paper]](https://ieeexplore.ieee.org/document/9416248) [[code]](https://github.com/erzhuoshao/DeepFlowGen)
-
-
-
-### Molecular Graph Contrastive Learning with Parameterized Explainable Augmentations
-
-Y. Wang\*, Y. Min\*, **Erzhuo Shao**, J. Wu
-
-*Proceedings of The IEEE International Conference on Bioinformatics and Biomedicine 2021 (BIBM 2021)*
-
-
-
-# In Submission
-
-### Epidemic Control under Exploration & Return Movement Dichotomy
-
-**Erzhuo Shao**, F. Xu, Y. Li.
-
-[[slide]](https://erzhuoshao.github.io/files/epidemic.pdf)
-
-
-
-### Interior Individual Trajectory Simulation with Population Distribution Constraint
-
-**Erzhuo Shao**, Z. Han, Y. Li.
-
-*Major Revision in TIST*
-
-
-
-### Sequential Basket Recommendation with Future Reference Items
-
-Z. Pardos, **Erzhuo Shao**.
-
-*Submitted to TKDE*
-
-
-
-### Disease Simulation in Airport Scenario Based on Individual Mobility Model
-
-Z. Han, S. Ma, C. Gao, **Erzhuo Shao**, Y. Xie, Y. Zhang, L. Geng, Y. Li.
-
+{% bibliography --query @*[group=ml] %}
+</div>

@@ -1,0 +1,71 @@
+# Talks and posters, shown on the Talks page in the order listed (newest first).
+# Each talk needs: title, event, year. A poster has no title: only where it was presented.
+# Optional: location, date (free text, e.g. "November"), url, slides, video
+# type: invited | contributed | poster
+
+- title: "Bolero: An AI Scientist Framework for Exploratory Research Based on the Epistemic World Model"
+  event: School of Journalism and Mass Communication, University of Wisconsin–Madison
+  location: Madison, WI
+  date: November
+  year: 2026
+  type: invited
+
+- title: "SciSciGPT and Beyond: AI Scientists and the Science of Science"
+  event: Center for Advanced Study in the Behavioral Sciences (CASBS), Stanford University
+  location: Stanford, CA
+  date: July
+  year: 2026
+  type: invited
+
+- title: SciSciGPT
+  event: The 3rd Metascience Academic Conference
+  location: Beijing, China
+  date: November
+  year: 2025
+  type: invited
+
+- title: Shared Leadership in Science
+  event: The 12th International Conference on Computational Social Science (IC2S2)
+  location: Burlington, VT
+  date: July
+  year: 2026
+  type: contributed
+
+- title: SciSciGPT
+  event: "NetSci 2026: The International School and Conference on Network Science"
+  location: Boston, MA
+  date: June
+  year: 2026
+  type: contributed
+
+- title: SciSciGPT
+  event: NBER Innovation Information Initiative Technical Working Group Meeting
+  location: Cambridge, MA
+  date: December
+  year: 2025
+  type: contributed
+
+- event: International Conference on the Science of Science and Innovation (ICSSI) 2026
+  location: Washington, DC
+  date: June
+  year: 2026
+  type: poster
+
+- event: "NetSci 2026: The International School and Conference on Network Science"
+  location: Boston, MA
+  date: June
+  year: 2026
+  type: poster
+
+- event: CSSI Science & Politics Symposium
+  location: Evanston, IL
+  date: October
+  year: 2025
+  type: poster
+
+- event: The 30th ACM International Conference on Information and Knowledge Management (CIKM)
+  location: Online
+  date: November
+  year: 2021
+  type: poster
+  video: https://www.youtube.com/watch?v=G7NxgD7xb4M
