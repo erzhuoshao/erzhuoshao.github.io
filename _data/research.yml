@@ -58,7 +58,7 @@
       alt: "The same run at time 1200: the array has broken up into stretched, irregular vortices."
   plates_caption: "From the physics case study: a Taylor–Green vortex in a compressible fluid with odd viscosity, at two times of the same run. Brown is counterclockwise rotation, blue is clockwise."
   venue: Working paper
-  title: "Bolero: An Open Framework for the Co-Evolution of Findings and Research Programs"
+  title: "Bolero: An AI Scientist Framework for Exploratory Research Based on the Epistemic World Model"
   authors: "**Erzhuo Shao**, Yifan Qian, Ege Eren, Zihang Lin, Yue Bai, Dashun Wang"
   text:
     - Open-ended research advances through the co-evolution of findings and research programs. Programs pose questions, findings answer them, and the answers reshape the programs that set the next questions. Current AI scientists rarely implement this co-evolution.
